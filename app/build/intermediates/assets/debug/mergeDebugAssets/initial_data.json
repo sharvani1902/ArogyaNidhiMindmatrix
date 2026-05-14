@@ -1,0 +1,37 @@
+{
+  "schemes": [
+    {
+      "id": 1,
+      "nameEn": "Ayushman Bharat PM-JAY",
+      "nameHi": "आयुष्मान भारत पीएम-जय",
+      "maxIncomeLimit": 500000,
+      "bplRequired": true,
+      "benefits": ["Rs. 5 lakh family health cover", "Cashless treatment", "Pre and post hospitalization support"]
+    },
+    {
+      "id": 2,
+      "nameEn": "Rashtriya Swasthya Bima Yojana",
+      "nameHi": "राष्ट्रीय स्वास्थ्य बीमा योजना",
+      "maxIncomeLimit": 300000,
+      "bplRequired": false,
+      "benefits": ["Hospitalization support", "Coverage for enrolled family members"]
+    },
+    {
+      "id": 3,
+      "nameEn": "Janani Shishu Suraksha Karyakram",
+      "nameHi": "जननी शिशु सुरक्षा कार्यक्रम",
+      "maxIncomeLimit": 700000,
+      "bplRequired": false,
+      "benefits": ["Free delivery services", "Free diagnostics and medicines", "Free transport support"]
+    }
+  ],
+  "hospitals": [
+    {
+      "id": 1,
+      "name": "Bangalore Medical College",
+      "district": "Bengaluru Urban",
+      "state": "Karnataka",
+      "acceptedSchemes": [1, 2, 4]
+    }
+  ]
+}

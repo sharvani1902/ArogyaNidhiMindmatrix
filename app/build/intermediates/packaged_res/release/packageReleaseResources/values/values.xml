@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arogya-Nidhi</string>
+    <style name="Theme.ArogyaNidhi" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F9F9F9</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+    </style>
+</resources>

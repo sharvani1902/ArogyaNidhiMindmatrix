@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "137775503850",
+    "project_id": "arogyanidhi-38ced",
+    "storage_bucket": "arogyanidhi-38ced.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:137775503850:android:4f6aaa09e4d32854017a93",
+        "android_client_info": {
+          "package_name": "com.arogyanidhi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvARyy_DNjTA157FsXolu87Bh-ir9pIV0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
